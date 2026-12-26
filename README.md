@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="./docs/huong-dan-cai-dat/img/notebook.jpg" alt="ResearchBook: answers with clickable citations, sources and Studio side by side" width="820"/>
+  <img src="./docs/readme-cover.svg" alt="ResearchBook: a local-first research notebook for searching sources, verifying citations and creating study notes" width="100%"/>
 
-  # ResearchBook - Local NotebookLM Alternative
+  # ResearchBook
 
   **Contribution fork:** [Original ResearchBook project](https://github.com/researchbook-team/ResearchBook) · [Ayaz Ahmad's Studio citation fix (PR #217)](https://github.com/researchbook-team/ResearchBook/pull/217)
 
-  **Chat with your PDFs, Word files, slides and web pages. Every answer cites the exact passage, so you can check it in one click.**
+  **Work with PDFs, Word documents, slides, and web pages in one place. Ask questions and open the original source passages through clickable citations.**
 
-  **Runs on your computer (Windows, macOS, Linux), works with your own Gemini, OpenAI, Claude or DeepSeek key, and plugs into Claude Code, Codex and Antigravity through MCP.**
+  ResearchBook runs locally on Windows, macOS, and Linux. Bring your own AI provider key, and connect Claude Code, Codex, or Antigravity through MCP.
 
   [![npm](https://img.shields.io/npm/v/researchbook?color=CA7A5E&label=npm)](https://www.npmjs.com/package/researchbook)
   [![Downloads](https://img.shields.io/npm/dm/researchbook?color=CA7A5E&label=downloads)](https://www.npmjs.com/package/researchbook)
@@ -18,7 +18,7 @@
 
   [<img src="./docs/readme-icons/start.svg" width="14" height="14" alt=""> Quick Start](#quick-start) • [<img src="./docs/readme-icons/features.svg" width="14" height="14" alt=""> Features](#key-features) • [<img src="./docs/readme-icons/mcp.svg" width="14" height="14" alt=""> MCP](#use-with-ai-assistants-mcp) • [<img src="./docs/readme-icons/docker.svg" width="14" height="14" alt=""> Docker](#docker) • [<img src="./docs/readme-icons/faq.svg" width="14" height="14" alt=""> FAQ](#faq)
 
-  [Tiếng Việt](./i18n/README.vi.md) • [Français](./i18n/README.fr.md) • [简体中文](./i18n/README.zh-CN.md) • [Español](./i18n/README.es.md) • [Deutsch](./i18n/README.de.md)
+  [Vietnamese](./i18n/README.vi.md) • [French](./i18n/README.fr.md) • [Simplified Chinese](./i18n/README.zh-CN.md) • [Spanish](./i18n/README.es.md) • [German](./i18n/README.de.md)
 </div>
 
 ---
@@ -87,7 +87,7 @@ On Windows, run these in **Command Prompt** (`cmd`). The first run takes from a 
 
 > *"How did each study select participants? Cite the methods section of each paper."*
 
-Click `[1]`, `[2]` in the answer to read the original passages. The interface is in English, Tiếng Việt, Français, 简体中文, Español and Deutsch (flag button in the top bar).
+Click `[1]`, `[2]` in the answer to read the original passages. The interface is available in English, Vietnamese, French, Simplified Chinese, Spanish, and German. Use the language selector in the top bar to switch.
 
 ---
 
@@ -184,7 +184,7 @@ On Windows use `"command": "cmd", "args": ["/c", "rsbook", "mcp"]`. For Codex (`
 
 \* Scanned PDFs and images use your AI key for OCR. Paid tools respect your spend limits and stop when the assistant cancels. Long answers and Studio runs can use `background=true` so the assistant does not time out.
 
-Notebooks can be named by id or title, with or without accents (`lich su` finds `Lịch sử`). Errors come with a code such as `NOT_FOUND`, `LOCKED` or `BUDGET` and say whether retrying can help.
+Find notebooks by ID or title. Title searches work with or without accents. Errors come with a code such as `NOT_FOUND`, `LOCKED` or `BUDGET` and say whether retrying can help.
 
 **Prompts**: `research_question`, `summarize_notebook`, `literature_review` (in Claude Code: `/mcp__researchbook__research_question`).
 

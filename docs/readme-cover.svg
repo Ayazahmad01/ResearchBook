@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="330" viewBox="0 0 1120 330" role="img" aria-labelledby="title desc">
+<title id="title">ResearchBook — Local-first research notebook</title>
+<desc id="desc">English cover graphic showing the ResearchBook logo and three core workflows: search sources, verify citations, and create study notes.</desc>
+<defs>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fdf9f3"/><stop offset="1" stop-color="#f2e9de"/></linearGradient>
+  <clipPath id="frame"><rect width="1120" height="330" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1120" height="330" fill="url(#paper)"/>
+  <rect x="765" width="355" height="330" fill="#203038"/>
+  <rect width="1120" height="4" fill="#ca7a5e"/>
+  <svg x="42" y="29" width="54" height="54" viewBox="195.5 228 860 860" fill="none" stroke="#CA7A5E" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"><path d="M625.0 467.0C620.8 464.2 609.2 455.8 600.0 450.0C590.8 444.2 580.0 437.3 570.0 432.0C560.0 426.7 551.7 422.2 540.0 418.0C528.3 413.8 513.3 410.0 500.0 407.0C486.7 404.0 476.7 402.0 460.0 400.0C443.3 398.0 420.0 395.5 400.0 395.0C380.0 394.5 356.7 395.5 340.0 397.0C323.3 398.5 311.0 401.2 300.0 404.0C289.0 406.8 281.0 409.3 274.0 414.0C267.0 418.7 261.5 424.3 258.0 432.0C254.5 439.7 253.8 455.3 253.0 460.0L253.0 820.0C253.7 823.8 253.5 837.2 257.0 843.0C260.5 848.8 266.8 853.3 274.0 855.0C281.2 856.7 289.0 854.7 300.0 853.0C311.0 851.3 323.3 847.0 340.0 845.0C356.7 843.0 380.0 841.0 400.0 841.0C420.0 841.0 443.3 842.7 460.0 845.0C476.7 847.3 486.7 850.8 500.0 855.0C513.3 859.2 526.7 863.5 540.0 870.0C553.3 876.5 565.8 885.7 580.0 894.0C594.2 902.3 617.5 915.7 625.0 920.0"/>
+<path d="M625.0 467.0C629.2 464.2 640.8 455.8 650.0 450.0C659.2 444.2 670.0 437.3 680.0 432.0C690.0 426.7 698.3 422.2 710.0 418.0C721.7 413.8 736.7 410.0 750.0 407.0C763.3 404.0 773.3 402.0 790.0 400.0C806.7 398.0 830.0 395.5 850.0 395.0C870.0 394.5 893.3 395.5 910.0 397.0C926.7 398.5 939.0 401.2 950.0 404.0C961.0 406.8 969.0 409.3 976.0 414.0C983.0 418.7 988.5 424.3 992.0 432.0C995.5 439.7 996.2 455.3 997.0 460.0L997.0 820.0C996.3 823.8 996.5 837.2 993.0 843.0C989.5 848.8 983.2 853.3 976.0 855.0C968.8 856.7 961.0 854.7 950.0 853.0C939.0 851.3 926.7 847.0 910.0 845.0C893.3 843.0 870.0 841.0 850.0 841.0C830.0 841.0 806.7 842.7 790.0 845.0C773.3 847.3 763.3 850.8 750.0 855.0C736.7 859.2 723.3 863.5 710.0 870.0C696.7 876.5 684.2 885.7 670.0 894.0C655.8 902.3 632.5 915.7 625.0 920.0"/>
+<path d="M571 445V665L625 624L679 665V445"/>
+<path d="M625 624V920"/></svg>
+  <text x="112" y="61" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2.7" fill="#915a46">OPEN-SOURCE RESEARCH TOOL</text>
+  <text x="42" y="143" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" letter-spacing="-2.8" fill="#1e2b32">ResearchBook</text>
+  <text x="46" y="184" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="500" fill="#415057">A local-first research notebook</text>
+  <path d="M46 209H708" stroke="#c4b3a3" stroke-width="1"/>
+  <text x="46" y="241" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#39484d">Ask questions. Trace citations. Turn sources into study notes.</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">
+    <text x="46" y="290" fill="#915a46">PYTHON</text>
+    <path d="M130 276v18" stroke="#c4b3a3"/>
+    <text x="148" y="290" fill="#915a46">FASTAPI</text>
+    <path d="M233 276v18" stroke="#c4b3a3"/>
+    <text x="251" y="290" fill="#915a46">REACT</text>
+    <path d="M326 276v18" stroke="#c4b3a3"/>
+    <text x="344" y="290" fill="#915a46">MCP</text>
+  </g>
+  <text x="800" y="47" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" letter-spacing="2.1" fill="#e0b49f">YOUR RESEARCH WORKFLOW</text>
+  <g fill="none" stroke="#de9d82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="818" cy="94" r="12"/><path d="m827 103 8 8"/>
+    <path d="M808 157h20v17h-20zM812 153h12M812 163h12M812 169h8"/>
+    <path d="M809 230h18v22h-18zM814 237h8M814 243h8M814 248h6"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="850" y="93" font-size="19" font-weight="700" fill="#f5f1ec">Search sources</text>
+    <text x="850" y="114" font-size="13" fill="#bdc9cc">PDFs, articles, web pages</text>
+    <text x="850" y="166" font-size="19" font-weight="700" fill="#f5f1ec">Verify citations</text>
+    <text x="850" y="187" font-size="13" fill="#bdc9cc">Trace answers to evidence</text>
+    <text x="850" y="241" font-size="19" font-weight="700" fill="#f5f1ec">Create study notes</text>
+    <text x="850" y="262" font-size="13" fill="#bdc9cc">Summaries, quizzes, reports</text>
+  </g>
+  <path d="M800 134H1080M800 207H1080" stroke="#536068" stroke-width=".8"/>
+  <path d="M800 287H1080" stroke="#ca7a5e" stroke-width="1.3"/>
+  <text x="800" y="309" fill="#e0b49f" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.5">LOCAL FIRST · MIT LICENSE</text>
+</g>
+</svg>
