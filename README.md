@@ -3,6 +3,8 @@
 
   # ResearchBook - Local NotebookLM Alternative
 
+  **Contribution fork:** [Original ResearchBook project](https://github.com/researchbook-team/ResearchBook) · [Ayaz Ahmad's Studio citation fix (PR #217)](https://github.com/researchbook-team/ResearchBook/pull/217)
+
   **Chat with your PDFs, Word files, slides and web pages. Every answer cites the exact passage, so you can check it in one click.**
 
   **Runs on your computer (Windows, macOS, Linux), works with your own Gemini, OpenAI, Claude or DeepSeek key, and plugs into Claude Code, Codex and Antigravity through MCP.**
@@ -10,39 +12,39 @@
   [![npm](https://img.shields.io/npm/v/researchbook?color=CA7A5E&label=npm)](https://www.npmjs.com/package/researchbook)
   [![Downloads](https://img.shields.io/npm/dm/researchbook?color=CA7A5E&label=downloads)](https://www.npmjs.com/package/researchbook)
   [![GHCR](https://img.shields.io/badge/GHCR-researchbook-blue?logo=github)](https://github.com/researchbook-team/ResearchBook/pkgs/container/researchbook)
-  [![MCP](https://img.shields.io/badge/MCP-Claude%20%C2%B7%20Codex%20%C2%B7%20Antigravity-8A2BE2)](#-use-with-ai-assistants-mcp)
+  [![MCP](https://img.shields.io/badge/MCP-Claude%20%C2%B7%20Codex%20%C2%B7%20Antigravity-8A2BE2)](#use-with-ai-assistants-mcp)
   [![ResearchBook MCP server](https://glama.ai/mcp/servers/researchbook-team/ResearchBook/badges/score.svg)](https://glama.ai/mcp/servers/researchbook-team/ResearchBook)
   [![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/researchbook-team/ResearchBook/blob/main/LICENSE)
 
-  [🚀 Quick Start](#-quick-start) • [💡 Features](#-key-features) • [🤖 MCP](#-use-with-ai-assistants-mcp) • [🐳 Docker](#-docker) • [❓ FAQ](#-faq)
+  [<img src="./docs/readme-icons/start.svg" width="14" height="14" alt=""> Quick Start](#quick-start) • [<img src="./docs/readme-icons/features.svg" width="14" height="14" alt=""> Features](#key-features) • [<img src="./docs/readme-icons/mcp.svg" width="14" height="14" alt=""> MCP](#use-with-ai-assistants-mcp) • [<img src="./docs/readme-icons/docker.svg" width="14" height="14" alt=""> Docker](#docker) • [<img src="./docs/readme-icons/faq.svg" width="14" height="14" alt=""> FAQ](#faq)
 
-  [🇻🇳 Tiếng Việt](./i18n/README.vi.md) • [🇫🇷 Français](./i18n/README.fr.md) • [🇨🇳 简体中文](./i18n/README.zh-CN.md) • [🇪🇸 Español](./i18n/README.es.md) • [🇩🇪 Deutsch](./i18n/README.de.md)
+  [Tiếng Việt](./i18n/README.vi.md) • [Français](./i18n/README.fr.md) • [简体中文](./i18n/README.zh-CN.md) • [Español](./i18n/README.es.md) • [Deutsch](./i18n/README.de.md)
 </div>
 
 ---
 
-## 🤔 Why ResearchBook?
+## <img src="./docs/readme-icons/overview.svg" width="20" height="20" alt=""> Why ResearchBook?
 
 **Reading with AI usually means trading away control:**
 
-- ❌ Your documents live in someone else's cloud
-- ❌ Answers sound confident, but you cannot see where they came from
-- ❌ One AI vendor, one subscription, one price
-- ❌ Scanned PDFs, slides and spreadsheets are hard to search
-- ❌ Your coding assistant cannot read the papers sitting in your notes
+- <img src="./docs/readme-icons/minus.svg" width="14" height="14" alt=""> Your documents live in someone else's cloud
+- <img src="./docs/readme-icons/minus.svg" width="14" height="14" alt=""> Answers sound confident, but you cannot see where they came from
+- <img src="./docs/readme-icons/minus.svg" width="14" height="14" alt=""> One AI vendor, one subscription, one price
+- <img src="./docs/readme-icons/minus.svg" width="14" height="14" alt=""> Scanned PDFs, slides and spreadsheets are hard to search
+- <img src="./docs/readme-icons/minus.svg" width="14" height="14" alt=""> Your coding assistant cannot read the papers sitting in your notes
 
 **ResearchBook fixes that:**
 
-- ✅ **Local first** - notebooks, notes and keys stay in one folder on your computer. No account.
-- ✅ **Clickable citations** - every point gets a `[1]`; click it to open the exact passage and page.
-- ✅ **Bring your own AI** - Gemini (free tier), OpenAI, Claude, DeepSeek, Grok, Mistral, Qwen and 10+ more, plus any OpenAI / Anthropic compatible gateway. Daily and monthly spend limits included.
-- ✅ **Real documents** - PDF (scanned too, via OCR), Word, PowerPoint, Excel, EPUB, OpenDocument (ODT/ODS/ODP), HTML, images, Markdown, pasted text, web pages, YouTube videos, audio and video files.
-- ✅ **Studio** - summaries, FAQs, study guides, detailed reports, PowerPoint presentations, quizzes, mind maps, flashcards, audio overviews and your own prompt templates.
-- ✅ **MCP server** - Claude Code, Codex, Antigravity, Cursor and VS Code can search and cite your notebooks.
+- <img src="./docs/readme-icons/check.svg" width="14" height="14" alt=""> **Local first** - notebooks, notes and keys stay in one folder on your computer. No account.
+- <img src="./docs/readme-icons/check.svg" width="14" height="14" alt=""> **Clickable citations** - every point gets a `[1]`; click it to open the exact passage and page.
+- <img src="./docs/readme-icons/check.svg" width="14" height="14" alt=""> **Bring your own AI** - Gemini (free tier), OpenAI, Claude, DeepSeek, Grok, Mistral, Qwen and 10+ more, plus any OpenAI / Anthropic compatible gateway. Daily and monthly spend limits included.
+- <img src="./docs/readme-icons/check.svg" width="14" height="14" alt=""> **Real documents** - PDF (scanned too, via OCR), Word, PowerPoint, Excel, EPUB, OpenDocument (ODT/ODS/ODP), HTML, images, Markdown, pasted text, web pages, YouTube videos, audio and video files.
+- <img src="./docs/readme-icons/check.svg" width="14" height="14" alt=""> **Studio** - summaries, FAQs, study guides, detailed reports, PowerPoint presentations, quizzes, mind maps, flashcards, audio overviews and your own prompt templates.
+- <img src="./docs/readme-icons/check.svg" width="14" height="14" alt=""> **MCP server** - Claude Code, Codex, Antigravity, Cursor and VS Code can search and cite your notebooks.
 
 ---
 
-## 🔄 How It Works
+## <img src="./docs/readme-icons/workflow.svg" width="20" height="20" alt=""> How It Works
 
 ```
 ┌──────────────────────────┐        ┌──────────────────────────────────────┐
@@ -66,7 +68,9 @@
 
 ---
 
-## ⚡ Quick Start
+<a name="quick-start"></a>
+
+## <img src="./docs/readme-icons/start.svg" width="20" height="20" alt=""> Quick Start
 
 **1. Install** - needs [Node.js](https://nodejs.org) 18+ (LTS). Python is downloaded automatically.
 
@@ -75,7 +79,7 @@ npm i -g researchbook
 rsbook
 ```
 
-On Windows, run these in **Command Prompt** (`cmd`). The first run takes from a few seconds to a few minutes, then a menu appears: press **Enter** on *Open ResearchBook in your browser* (`http://127.0.0.1:8000`). Prefer containers? See [Docker](#-docker).
+On Windows, run these in **Command Prompt** (`cmd`). The first run takes from a few seconds to a few minutes, then a menu appears: press **Enter** on *Open ResearchBook in your browser* (`http://127.0.0.1:8000`). Prefer containers? See [Docker](#docker).
 
 **2. Connect an AI provider** - **Settings** (gear icon) → **AI & API keys** → pick a provider → **Get a key** → paste → **Save key**. Google Gemini has a free tier and is the easiest start.
 
@@ -87,9 +91,11 @@ Click `[1]`, `[2]` in the answer to read the original passages. The interface is
 
 ---
 
-## 💡 Key Features
+<a name="key-features"></a>
 
-### 💬 Answers you can verify
+## <img src="./docs/readme-icons/features.svg" width="20" height="20" alt=""> Key Features
+
+### <img src="./docs/readme-icons/answers.svg" width="20" height="20" alt=""> Answers you can verify
 
 - Numbered citations `[n]` for every point; hover to preview, click to open the passage in its source.
 - Ask by chapter, section or article (*"what does chapter 3 say?"*, *"Article 5"*) and the AI reads that whole part.
@@ -98,7 +104,7 @@ Click `[1]`, `[2]` in the answer to read the original passages. The interface is
 - Several chats per notebook, follow-up suggestions, save any answer as a note, retry with a different model in one click.
 - Diagrams (Mermaid) are drawn right in answers and notes.
 
-### 🔎 Keyword + semantic search (RAG)
+### <img src="./docs/readme-icons/search.svg" width="20" height="20" alt=""> Keyword + semantic search (RAG)
 
 - Passages are found before anything is sent to the AI: keyword search (BM25) handles accents, typos, plurals and abbreviations in English, French, Spanish, German, Chinese and Vietnamese.
 - Semantic search finds the right passage even when the words differ. Run it free and offline with the on-device reader: [Basic](https://www.npmjs.com/package/researchbook-e5-vien) (English, Vietnamese, French) or [Advanced](https://www.npmjs.com/package/researchbook-e5-multi) (adds Chinese, Spanish, German, Japanese, Korean, Russian…; recommended for Chinese, Spanish or German documents), or use Gemini, OpenAI, Voyage AI, Cohere or Jina AI embeddings.
@@ -106,7 +112,7 @@ Click `[1]`, `[2]` in the answer to read the original passages. The interface is
 - Small notebooks are sent whole; large ones switch to search automatically.
 - **Search all notebooks** at once, or **Ask AI across notebooks**: it plans a few searches and writes one cited answer from all of them (password-protected notebooks are skipped).
 
-### 🎓 Studio
+### <img src="./docs/readme-icons/studio.svg" width="20" height="20" alt=""> Studio
 
 Turn sources into summaries, FAQs, study guides, quizzes, mind maps, flashcards and audio overviews (podcast-style, two hosts or one narrator), plus:
 
@@ -116,27 +122,29 @@ Turn sources into summaries, FAQs, study guides, quizzes, mind maps, flashcards 
 
 Every task asks for your request first and lets you untick sources for that run only, so the AI reads just what you need (and spends fewer tokens). Outputs are saved as notes and download as `.md`, `.txt` or `.docx`.
 
-### 🎬 YouTube, audio and video
+### <img src="./docs/readme-icons/media.svg" width="20" height="20" alt=""> YouTube, audio and video
 
 Paste a YouTube link to import its captions with timestamps (no API key needed). Audio (MP3, M4A, WAV…) and video (MP4, MOV, WebM) files are transcribed with timestamps by Google Gemini (needs a Gemini key). Adding a file or link that is already in the notebook asks first.
 
-### 💰 Cost control
+### <img src="./docs/readme-icons/cost.svg" width="20" height="20" alt=""> Cost control
 
 Pay providers directly for what you use. Daily and monthly limits (USD, or tokens for custom gateways), a cost dashboard, accurate token counting and prompt caching keep the bill predictable.
 
-### 🗂️ Organise and protect
+### <img src="./docs/readme-icons/organise.svg" width="20" height="20" alt=""> Organise and protect
 
 Pin notebooks, icons and descriptions, source folders, enable / disable sources, password-protected notebooks, export / import notebooks as `.zip`, one-click backups (automatic before every update), light / dark theme, six fonts (including Times New Roman and Arial), keyboard shortcuts (`?`). Open notebooks from your phone on the same Wi-Fi (encrypted, password protected).
 
 ---
 
-## 🌐 Supported AI Providers
+## <img src="./docs/readme-icons/providers.svg" width="20" height="20" alt=""> Supported AI Providers
 
 Google Gemini · OpenAI · Anthropic (Claude) · DeepSeek · xAI (Grok) · Mistral · Qwen · Z.ai (GLM) · Kimi · MiniMax · Meta · Microsoft AI · Cohere · Groq · OpenRouter · Perplexity · Command Code · Cerebras · NVIDIA · Together AI, and any **OpenAI compatible** or **Anthropic compatible** gateway (including local models). One provider is enough; each notebook picks its own model.
 
 ---
 
-## 🤖 Use with AI Assistants (MCP)
+<a name="use-with-ai-assistants-mcp"></a>
+
+## <img src="./docs/readme-icons/mcp.svg" width="20" height="20" alt=""> Use with AI Assistants (MCP)
 
 ResearchBook ships a local **MCP** (Model Context Protocol) server. Claude Code, Claude Desktop, OpenAI Codex, Google Antigravity, Cursor, VS Code and Gemini CLI can list your notebooks, search passages with page numbers, read sources, add files, save notes and run Studio. If ResearchBook is not open, it starts in the background.
 
@@ -186,7 +194,9 @@ Notebooks can be named by id or title, with or without accents (`lich su` finds 
 
 ---
 
-## 🐳 Docker
+<a name="docker"></a>
+
+## <img src="./docs/readme-icons/docker.svg" width="20" height="20" alt=""> Docker
 
 Images for `linux/amd64` and `linux/arm64` are published to GitHub Container Registry:
 
@@ -204,7 +214,7 @@ Open `http://127.0.0.1:8000`. Everything (notebooks, notes, API keys, backups, o
 
 ---
 
-## ⌨️ The `rsbook` Command
+## <img src="./docs/readme-icons/terminal.svg" width="20" height="20" alt=""> The `rsbook` Command
 
 | Command | What it does |
 |---|---|
@@ -221,7 +231,7 @@ Open `http://127.0.0.1:8000`. Everything (notebooks, notes, API keys, backups, o
 
 ---
 
-## 🔒 Data & Privacy
+## <img src="./docs/readme-icons/privacy.svg" width="20" height="20" alt=""> Data & Privacy
 
 - Everything lives in `~/.researchbook` (`%USERPROFILE%\.researchbook` on Windows). Updates keep your data; `rsbook uninstall` only removes what ResearchBook created.
 - **Stored locally, processed where you choose.** When you use a cloud AI provider, ResearchBook sends your key and only what the task needs: the question and relevant passages for chat and Studio, scanned pages for OCR, passage text for embedding APIs. The on-device reader keeps search fully local.
@@ -232,7 +242,9 @@ Open `http://127.0.0.1:8000`. Everything (notebooks, notes, API keys, backups, o
 
 ---
 
-## ❓ FAQ
+<a name="faq"></a>
+
+## <img src="./docs/readme-icons/faq.svg" width="20" height="20" alt=""> FAQ
 
 **Is it free?** ResearchBook is free and open source (MIT). You pay your AI provider for usage, or use Gemini's free tier; on-device search is free.
 
@@ -246,7 +258,7 @@ Open `http://127.0.0.1:8000`. Everything (notebooks, notes, API keys, backups, o
 
 ---
 
-## 🐛 Troubleshooting
+## <img src="./docs/readme-icons/troubleshooting.svg" width="20" height="20" alt=""> Troubleshooting
 
 | Problem | Fix |
 |---|---|
@@ -260,7 +272,7 @@ Open `http://127.0.0.1:8000`. Everything (notebooks, notes, API keys, backups, o
 
 ---
 
-## 🛠️ Tech Stack
+## <img src="./docs/readme-icons/stack.svg" width="20" height="20" alt=""> Tech Stack
 
 FastAPI + Uvicorn · SQLite (WAL, FTS5) · React 19 + Vite + TypeScript + Tailwind · ONNX Runtime (multilingual-e5-small, BGE-M3, Granite 97M, BGE Reranker v2 M3) · httpx (no vendor SDKs) · Node.js CLI and MCP server (no dependencies).
 
@@ -268,13 +280,13 @@ Developer docs (run from source, configuration, security, tests, releases): [doc
 
 ---
 
-## 🤝 Contributing
+## <img src="./docs/readme-icons/contributing.svg" width="20" height="20" alt=""> Contributing
 
 Bug reports, translations, docs and code are all welcome. Start with [CONTRIBUTING.md](https://github.com/researchbook-team/ResearchBook/blob/main/CONTRIBUTING.md) and the [good first issues](https://github.com/researchbook-team/ResearchBook/labels/good%20first%20issue); ask questions in [Discussions](https://github.com/researchbook-team/ResearchBook/discussions). Please report security problems privately as described in [SECURITY.md](https://github.com/researchbook-team/ResearchBook/blob/main/SECURITY.md).
 
 ---
 
-## 📬 Contact
+## <img src="./docs/readme-icons/contact.svg" width="20" height="20" alt=""> Contact
 
 - Website: [huyrsbook.dev](https://huyrsbook.dev/)
 - Email: [khongcobiet1049@gmail.com](mailto:khongcobiet1049@gmail.com)
@@ -284,6 +296,6 @@ Bug reports, translations, docs and code are all welcome. Start with [CONTRIBUTI
 
 ---
 
-## 📄 License
+## <img src="./docs/readme-icons/license.svg" width="20" height="20" alt=""> License
 
 [MIT](https://github.com/researchbook-team/ResearchBook/blob/main/LICENSE) - free to use, copy, modify and distribute, including commercially, as long as the copyright notice and license are kept.
